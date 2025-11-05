@@ -1,0 +1,16 @@
+CSV Schema (close-only)
+
+Required columns:
+- date (YYYY-MM-DD)
+- instrument (string id, e.g., SPY)
+- region (US | EU | APAC or custom tag)
+- close (number)
+
+Example:
+date,instrument,region,close
+2024-01-02,SPY,US,472.12
+2024-01-03,SPY,US,469.31
+
+Notes:
+- Dates must be ascending per instrument.
+- Fill gaps or expect the app to forward-fill (warns in UI).

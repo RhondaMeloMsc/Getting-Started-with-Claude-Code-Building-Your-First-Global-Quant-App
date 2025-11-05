@@ -1,0 +1,6 @@
+Backlog
+- Region equal-risk weighting
+- Carry factor for FX
+- Walk-forward parameter grid
+- Turnover constraints at portfolio level
+- Add Cypress e2e tests

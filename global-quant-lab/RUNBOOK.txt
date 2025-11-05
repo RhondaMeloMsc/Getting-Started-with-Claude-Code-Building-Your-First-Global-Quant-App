@@ -1,0 +1,21 @@
+Runbook
+
+Dev:
+- npm install
+- npm run dev
+
+Build/Prod:
+- npm run build
+- npm start
+
+Tests:
+- npm test
+
+Lint/Format:
+- npm run lint
+- npm run format
+
+Troubleshooting:
+- CSV errors: verify schema and numeric columns
+- Empty charts: confirm overlapping date ranges across instruments
+- NaN metrics: ensure enough history for lookbacks (e.g., 200 days)

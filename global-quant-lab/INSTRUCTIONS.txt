@@ -1,0 +1,25 @@
+Global Quant Strategy Lab — Instructions
+
+1) Install dependencies:
+   npm install
+
+2) Start dev server:
+   npm run dev
+   → open http://localhost:3000
+
+3) Load data:
+   - Use bundled samples under /public/data
+   - Or upload your CSVs matching the schema in DATA_SCHEMA.txt
+
+4) Configure run:
+   - Choose strategy and parameters
+   - Choose region filter and rebalance frequency
+   - Set volatility target and transaction cost bps
+
+5) Run & Inspect:
+   - See equity curve, drawdown, contributions
+   - Review metrics (Sharpe, Vol, MDD, etc.)
+
+6) Export:
+   - Download daily PnL/positions CSV
+   - Export Markdown “Research Note” for your repo or reports
